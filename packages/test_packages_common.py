@@ -5,7 +5,6 @@ from typing import Any
 from pathlib import Path
 
 from pytest_pyodide.runner import _BrowserBaseRunner
-from pytest_pyodide.utils import package_is_built as _package_is_built
 import pytest
 
 from conftest import package_is_built
@@ -40,10 +39,6 @@ def registered_packages() -> list[str]:
             packages.append(name)
 
     return packages
-
-
-def package_is_built(package_name):
-    return _package_is_built(package_name, pytest.pyodide_dist_dir)
 
 
 def test_parse_recipe() -> None:

@@ -85,7 +85,10 @@ def pytest_collection_modifyitems(config, items):
 
 
 def package_is_built(package_name):
-    return _package_is_built(package_name, pytest.pyodide_dist_dir)
+    # pyodide-lock.json lists packages by their normalized names (PEP 503: "ml-dtypes"),
+    # but recipe directories may use "_" or "." ("ml_dtypes", "bilby.cython").
+    normalized_name = re.sub(r"[-_.]+", "-", package_name).lower()
+    return _package_is_built(normalized_name, pytest.pyodide_dist_dir)
 
 
 def set_configs():
