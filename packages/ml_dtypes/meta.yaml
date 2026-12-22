@@ -1,11 +1,11 @@
 package:
   name: ml_dtypes
-  version: 0.6.0
+  version: 0.7.0
   top-level:
     - ml_dtypes
 source:
-  url: https://files.pythonhosted.org/packages/source/m/ml_dtypes/ml_dtypes-0.6.0.tar.gz
-  sha256: 5e60251d32ced5598972e4d5e06a2f044341f9291402551a3f6f0ec44f9299b0
+  url: https://files.pythonhosted.org/packages/source/m/ml_dtypes/ml_dtypes-0.7.0.tar.gz
+  sha256: 67fd890fb09d1e068cfe1b4dc8e204430ae7632102b4a4f854b093b6f02b3950
 requirements:
   run:
     - numpy
